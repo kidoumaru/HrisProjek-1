@@ -19,8 +19,8 @@ class Attendance extends Model
     {
         return [
             'attendance_date' => 'date',
-            'check_in' => 'datetime:H:i:s',
-            'check_out' => 'datetime:H:i:s',
+            'check_in' => 'string',
+            'check_out' => 'string',
         ];
     }
 
